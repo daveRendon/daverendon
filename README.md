@@ -30,11 +30,11 @@
 ## 📝 Latest [posts](https://blog.azinsider.net)
 
 <!-- BLOG_POSTS_START -->
-- [Your AI Agent Passed the Pilot. Its Cost Model Didn’t.](https://blog.azinsider.net/ai-agent-cost-optimization-microsoft-foundry-finop-4f9854a6ba81?source=user_profile_page---------4-------------7f23df591f29-------------------------)
-- [Your AI Agent Works. The Infrastructure Around It Is a Second Job.](https://blog.azinsider.net/microsoft-foundry-hosted-agents-migration-deep-dive-bacab5a60793?source=user_profile_page---------5-------------7f23df591f29-------------------------)
-- [Your Team Agrees on the Fix in Teams, Then Retypes It Into GitHub](https://blog.azinsider.net/github-app-microsoft-teams-copilot-thread-to-pull-request-606a8ca2150a?source=user_profile_page---------6-------------7f23df591f29-------------------------)
-- [Your AI Agent Is Waiting for Approval in a Tab You Can’t See](https://blog.azinsider.net/intelligent-terminal-0-3-ai-agent-sidebar-03fb530b9149?source=user_profile_page---------7-------------7f23df591f29-------------------------)
-- [Your AI Agent Can Reach SharePoint. It Still Doesn’t Know SharePoint.](https://blog.azinsider.net/sharepoint-tools-work-iq-mcp-ai-agents-d5b67b7872a4?source=user_profile_page---------9-------------7f23df591f29-------------------------)
+- [Your AI Agent Is Slow. Trace the Request Before Adding GPUs](https://blog.azinsider.net/ai-agent-latency-aks-8661a28ef9d5?source=user_profile_page---------4-------------7f23df591f29-------------------------)
+- [Your AI Agents Can Open Every File Your Users Can](https://blog.azinsider.net/contain-ai-agents-windows-mxc-intune-entra-agent-id-ed6de05b31ab?source=user_profile_page---------7-------------7f23df591f29-------------------------)
+- [Copilot Plugins Fail Quietly. Here’s How to Test and Ship Them](https://blog.azinsider.net/test-ship-microsoft-copilot-plugins-evals-wiqd-ecbe72313245?source=user_profile_page---------6-------------7f23df591f29-------------------------)
+- [Stop Fixing Risky AI Agents One at a Time](https://blog.azinsider.net/microsoft-perception-find-fix-risky-ai-agents-275bac79cc00?source=user_profile_page---------5-------------7f23df591f29-------------------------)
+- [Every New AI Tool Wants a Copy of Your Metrics. Give It Your Power BI Model Instead](https://blog.azinsider.net/power-bi-semantic-model-copilot-ai-agents-fabric-apps-10b806cd093f?source=user_profile_page---------9-------------7f23df591f29-------------------------)
 <!-- BLOG_POSTS_END -->
            
  
