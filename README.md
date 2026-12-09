@@ -30,11 +30,11 @@
 ## 📝 Latest [posts](https://blog.azinsider.net)
 
 <!-- BLOG_POSTS_START -->
-- [Your AI Agent Is Slow. Trace the Request Before Adding GPUs](https://blog.azinsider.net/ai-agent-latency-aks-8661a28ef9d5?source=user_profile_page---------4-------------7f23df591f29-------------------------)
-- [Your AI Agents Can Open Every File Your Users Can](https://blog.azinsider.net/contain-ai-agents-windows-mxc-intune-entra-agent-id-ed6de05b31ab?source=user_profile_page---------7-------------7f23df591f29-------------------------)
-- [Copilot Plugins Fail Quietly. Here’s How to Test and Ship Them](https://blog.azinsider.net/test-ship-microsoft-copilot-plugins-evals-wiqd-ecbe72313245?source=user_profile_page---------6-------------7f23df591f29-------------------------)
-- [Stop Fixing Risky AI Agents One at a Time](https://blog.azinsider.net/microsoft-perception-find-fix-risky-ai-agents-275bac79cc00?source=user_profile_page---------5-------------7f23df591f29-------------------------)
-- [Every New AI Tool Wants a Copy of Your Metrics. Give It Your Power BI Model Instead](https://blog.azinsider.net/power-bi-semantic-model-copilot-ai-agents-fabric-apps-10b806cd093f?source=user_profile_page---------9-------------7f23df591f29-------------------------)
+- [How to Keep AI Models and Agents Inside Your Network With Foundry on AKS](https://blog.azinsider.net/foundry-models-ai-agents-on-your-own-aks-clusters-gpu-flex-nodes-agent-grid-c63dc924ec47?source=user_profile_page---------4-------------7f23df591f29-------------------------)
+- [Your Postgres App Needs Analytics. It Doesn’t Need an ETL Pipeline](https://blog.azinsider.net/postgresql-analytics-without-etl-microsoft-fabric-horizondb-da6bb6fb4ebd?source=user_profile_page---------5-------------7f23df591f29-------------------------)
+- [You Took Great Notes in OneNote. Why Is Acting on Them Still Manual?](https://blog.azinsider.net/copilot-in-onenote-search-edit-act-on-notes-cowork-852dccfeb925?source=user_profile_page---------7-------------7f23df591f29-------------------------)
+- [Your AI Agent Shouldn’t Ask Permission for Everything. Here’s What Microsoft Built Instead](https://blog.azinsider.net/copilot-autopilot-ai-agent-approvals-crosscheck-architecture-71e947b877db?source=user_profile_page---------6-------------7f23df591f29-------------------------)
+- [More AI-Written Code Shouldn’t Mean More Incidents](https://blog.azinsider.net/ai-coding-agents-at-scale-replit-architecture-azure-6391e53d4883?source=user_profile_page---------8-------------7f23df591f29-------------------------)
 <!-- BLOG_POSTS_END -->
            
  
