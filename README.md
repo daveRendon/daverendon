@@ -30,11 +30,11 @@
 ## 📝 Latest [posts](https://blog.azinsider.net)
 
 <!-- BLOG_POSTS_START -->
-- [How to Keep AI Models and Agents Inside Your Network With Foundry on AKS](https://blog.azinsider.net/foundry-models-ai-agents-on-your-own-aks-clusters-gpu-flex-nodes-agent-grid-c63dc924ec47?source=user_profile_page---------4-------------7f23df591f29-------------------------)
-- [Your Postgres App Needs Analytics. It Doesn’t Need an ETL Pipeline](https://blog.azinsider.net/postgresql-analytics-without-etl-microsoft-fabric-horizondb-da6bb6fb4ebd?source=user_profile_page---------5-------------7f23df591f29-------------------------)
-- [You Took Great Notes in OneNote. Why Is Acting on Them Still Manual?](https://blog.azinsider.net/copilot-in-onenote-search-edit-act-on-notes-cowork-852dccfeb925?source=user_profile_page---------7-------------7f23df591f29-------------------------)
-- [Your AI Agent Shouldn’t Ask Permission for Everything. Here’s What Microsoft Built Instead](https://blog.azinsider.net/copilot-autopilot-ai-agent-approvals-crosscheck-architecture-71e947b877db?source=user_profile_page---------6-------------7f23df591f29-------------------------)
-- [More AI-Written Code Shouldn’t Mean More Incidents](https://blog.azinsider.net/ai-coding-agents-at-scale-replit-architecture-azure-6391e53d4883?source=user_profile_page---------8-------------7f23df591f29-------------------------)
+- [Agent Ready Data: How PepsiCo Engineered Its Agentic AI Stack on Azure](https://blog.azinsider.net/agent-ready-data-how-pepsico-engineered-its-agentic-ai-stack-on-azure-6a34429f34ec?source=user_profile_page---------0-------------7f23df591f29-------------------------)
+- [Inside Microsoft Foundry Toolbox and Content Understanding: A Technical Deep Dive](https://blog.azinsider.net/inside-microsoft-foundry-toolbox-and-content-understanding-a-technical-deep-dive-678b888fa703?source=user_profile_page---------1-------------7f23df591f29-------------------------)
+- [Agent Harnesses on Microsoft Foundry: A Deep Dive into Hosted Agents, Routines, and Autopilot…](https://blog.azinsider.net/agent-harnesses-on-microsoft-foundry-a-deep-dive-into-hosted-agents-routines-and-autopilot-64dbc0f244de?source=user_profile_page---------2-------------7f23df591f29-------------------------)
+- [Microsoft IQ, Explained: How to Build Context-Aware AI Agents That Actually Ship](https://blog.azinsider.net/microsoft-iq-explained-how-to-build-context-aware-ai-agents-that-actually-ship-05acb5059bc7?source=user_profile_page---------3-------------7f23df591f29-------------------------)
+- [A Cleanup Didn’t Stop AI Agents From Adding Complex Code. A Build Check Did.](https://blog.azinsider.net/ai-generated-code-cyclomatic-complexity-gate-ci-bd0e0f8e984b?source=user_profile_page---------4-------------7f23df591f29-------------------------)
 <!-- BLOG_POSTS_END -->
            
  
